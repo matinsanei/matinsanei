@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=160&section=header&text=Matin%20Mojazab%20Sanei&fontSize=34&fontColor=e6edf3&fontAlignY=38&desc=Full-Stack%20%26%20Systems-Oriented%20Developer%20%E2%80%94%20Isfahan%2C%20Iran&descSize=14&descAlignY=62&descColor=8b949e" width="100%" alt="Matin Mojazab Sanei" />
+
 
 <a href="https://github.com/matinsanei">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=640&lines=20yo+undergrad+at+Isfahan+University+of+Technology;Building+calm%2C+resilient+systems+end-to-end;Writing+UI+by+hand%2C+tracing+Docker+networks%2C+verifying+Rust+under+load" alt="Typing SVG" />
@@ -63,7 +63,6 @@ I write HTML, CSS, JavaScript, React, and Tailwind by hand, trace Node.js/TypeSc
 
 <div align="center">
   <br />
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=matinsanei&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&count_private=true" alt="GitHub Stats" />
   <img height="150" src="https://streak-stats.demolab.com?user=matinsanei&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3" alt="GitHub Streak" />
 </div>
 
